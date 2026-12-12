@@ -119,3 +119,43 @@ by_income <- analysis_df %>%
   )
 print(as.data.frame(by_income))
 
+# ------------------------------------------------------------
+# 6. Assumption checks
+# ------------------------------------------------------------
+cat("\n--- Normality: Shapiro-Wilk tests ---\n")
+print(shapiro.test(analysis_df$life_exp_years))
+print(shapiro.test(analysis_df$undernourishment_pct))
+
+cat("\nMost extreme countries (retained in the analysis):\n")
+print(as.data.frame(
+  analysis_df %>%
+    arrange(desc(undernourishment_pct)) %>%
+    select(`Country Name`, income_group, undernourishment_pct, life_exp_years) %>%
+    head(5)
+))
+
+# ------------------------------------------------------------
+# 7. Hypothesis tests
+# ------------------------------------------------------------
+cat("\n--- Primary test: Pearson product-moment correlation ---\n")
+pearson_test <- cor.test(analysis_df$undernourishment_pct,
+                         analysis_df$life_exp_years,
+                         method = "pearson")
+print(pearson_test)
+
+cat("\n--- Robustness check: Spearman rank correlation ---\n")
+# Ties in undernourishment mean an exact p-value is unavailable;
+# the asymptotic p-value is reported and this is noted in the report.
+spearman_test <- suppressWarnings(
+  cor.test(analysis_df$undernourishment_pct,
+           analysis_df$life_exp_years,
+           method = "spearman")
+)
+print(spearman_test)
+
+cat("\n--- Effect size and slope: linear model ---\n")
+model <- lm(life_exp_years ~ undernourishment_pct, data = analysis_df)
+print(summary(model))
+cat("\n95% confidence intervals for the model coefficients:\n")
+print(confint(model))
+
