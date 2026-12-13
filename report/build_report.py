@@ -241,11 +241,11 @@ para(
 )
 table([
     ["Commit message", "Broader impact"],
-    ["0ebb2d9 — Add data preparation, missingness audit and country-level aggregation",
+    ["3f4298e — Add data preparation, missingness audit and country-level aggregation",
      "Established the analytic sample (n = 138) and prevented pseudo-replication."],
-    ["0d3c364 — Add Pearson and Spearman correlation tests and effect size",
+    ["c071791 — Add Pearson and Spearman correlation tests and effect size",
      "Produced the inferential result, confidence interval, R² and slope."],
-    ["71b049f — Add publication-quality figures with normal-curve overlay",
+    ["18fbfdf — Add publication-quality figures with normal-curve overlay",
      "Delivered the rubric-critical visualisations, including the required histogram."],
 ])
 
