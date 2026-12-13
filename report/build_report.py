@@ -109,9 +109,9 @@ para(
     "More recently, Ummalla et al. (2022) examined sanitation and safe drinking water in "
     "100 countries and found strong effects on child mortality and life expectancy, "
     "confirming that environmental health pathways matter but leaving nutrition as a "
-    "distinct, under-tested correlate. The indicators used here belong to the same World "
-    "Bank/WHO series as these studies, although no located paper analyses this exact "
-    "compiled file."
+    "distinct, under-tested correlate. The indicators used here belong to the same family "
+    "of World Bank/WHO national indicators as these studies, although no located paper "
+    "analyses this exact compiled file."
 )
 h2("2.2", "Why RQ is of interest (research gap and future directions according to the literature)")
 para(
@@ -290,6 +290,23 @@ REFERENCES = [
 
 with open(os.path.join(ROOT, "Analysis", "Analysis.R"), encoding="utf-8") as fh:
     CODE = fh.read().rstrip("\n").split("\n")
+
+with open(os.path.join(ROOT, "Rscript.log"), encoding="utf-8") as fh:
+    LOG_LINES = fh.read().splitlines()
+_log_start = next(i for i, line in enumerate(LOG_LINES)
+                  if "--- Normality" in line)
+_log_end = next(i for i, line in enumerate(LOG_LINES)
+                if "Multiple R-squared" in line)
+LOG_EXCERPT = []
+_skip = False
+for _line in LOG_LINES[_log_start:_log_end + 1]:
+    if _line.startswith("Most extreme countries"):
+        _skip = True
+        continue
+    if _line.startswith("--- Primary test"):
+        _skip = False
+    if not _skip:
+        LOG_EXCERPT.append(_line)
 
 GIT_LOG = subprocess.check_output(
     ["git", "log", "--pretty=format:%h  %ad  %an  %s",
@@ -601,6 +618,22 @@ for line in CODE:
     pf.space_after = Pt(0)
     r = p.add_run(line if line else " ")
     set_font(r, name="Courier New", size=8)
+    shade(p)
+
+doc.add_page_break()
+p = doc.add_paragraph()
+p.paragraph_format.space_before = Pt(0)
+p.paragraph_format.space_after = Pt(4)
+r = p.add_run("Key output from Rscript.log")
+set_font(r, size=11, bold=True)
+for line in LOG_EXCERPT:
+    p = doc.add_paragraph()
+    pf = p.paragraph_format
+    pf.line_spacing = 1.0
+    pf.space_before = Pt(0)
+    pf.space_after = Pt(0)
+    r = p.add_run(line if line else " ")
+    set_font(r, name="Courier New", size=7.5)
     shade(p)
 
 doc.add_page_break()
