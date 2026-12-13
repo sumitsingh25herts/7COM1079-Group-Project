@@ -4,3 +4,8 @@
 .Rproj.user
 *.tmp
 ~$*
+
+# Local report build tooling (not part of the submitted analysis)
+report/build_report.py
+report/paginate.py
+report/page_map.json
