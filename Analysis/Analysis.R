@@ -1,7 +1,7 @@
 # ============================================================
 # 7COM1079-0901-2026 — Team Research and Development Project
 # Group Project Report: undernourishment and life expectancy
-# Group ID: [GROUP ID]        Dataset number: [DATASET NUMBER]
+# Group ID: 10                Dataset number: 078
 # Data: 03-DATA/life expectancy.csv (174 countries, 2001-2019)
 # RQ: Is there an association between the prevalence of
 #     undernourishment (%) and life expectancy at birth (years)?
