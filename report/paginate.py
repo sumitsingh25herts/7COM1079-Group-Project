@@ -30,7 +30,7 @@ TOC_ITEMS = [
     "3.3 Useful information for the data understanding",
     "4. Analysis",
     "4.1 Statistical test used to test the hypotheses and output",
-    "4.2 The null hypothesis is rejected / not rejected",
+    "4.2 The null hypothesis is rejected based on the p-value",
     "5. Evaluation – group’s experience at 7COM1079",
     "5.1 What went well",
     "5.2 Points for improvement",

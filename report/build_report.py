@@ -183,7 +183,7 @@ para(
     "Pearson’s r = −0.712, 95% CI [−0.785, −0.618], t(136) = −11.81, p < 0.001; "
     "Spearman’s ρ = −0.806, p < 0.001; R² = 0.506."
 )
-h2("4.2", "The null hypothesis is rejected / not rejected based on the p-value")
+h2("4.2", "The null hypothesis is rejected based on the p-value")
 para(
     "H0 is rejected: the correlation is negative and statistically significant "
     "(p < 0.001). The slope is −0.598 years per percentage point of undernourishment "
@@ -525,7 +525,7 @@ TOC_ITEMS = [
     (1, "3.3 Useful information for the data understanding"),
     (0, "4. Analysis"),
     (1, "4.1 Statistical test used to test the hypotheses and output"),
-    (1, "4.2 The null hypothesis is rejected / not rejected"),
+    (1, "4.2 The null hypothesis is rejected based on the p-value"),
     (0, "5. Evaluation – group’s experience at 7COM1079"),
     (1, "5.1 What went well"),
     (1, "5.2 Points for improvement"),
