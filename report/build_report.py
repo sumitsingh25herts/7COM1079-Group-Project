@@ -236,7 +236,8 @@ para("No changes were made to group membership after the original allocation.")
 h2("5.6", "Comment on the GitHub log output")
 para(
     "The GitHub log in Appendix B shows incremental, attributable commits for data "
-    "preparation, analysis, figures, drafting and final checks. The three most "
+    "preparation, analysis, figures, drafting and final checks. The repository is at "
+    "https://github.com/sumitsingh25herts/7COM1079-Group-Project. The three most "
     "significant commits were:"
 )
 table([
