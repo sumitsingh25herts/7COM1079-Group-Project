@@ -641,6 +641,9 @@ doc.add_page_break()
 doc.add_heading("Appendix B: GitHub log output", level=2)
 rich(doc, "The log below was produced with: git log --pretty=format:'%h  %ad  %an  %s' "
           "--date=format:'%d %b %Y %H:%M' --graph --decorate --all")
+rich(doc, "GitHub usernames: sumitsingh25herts (Sumitkumar Singh), Gauravsri1809 "
+          "(Gaurav Srivastava), VajjaTejaswini4258 (Tejaswini Vajja), cv25aaj "
+          "(Chaitanya Vadlamudi).")
 for line in GIT_LOG:
     p = doc.add_paragraph()
     pf = p.paragraph_format
