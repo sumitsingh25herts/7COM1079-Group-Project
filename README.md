@@ -1,7 +1,7 @@
 # 7COM1079 Group Project — Undernourishment and Life Expectancy
 
-**Group ID:** [GROUP ID]  
-**Dataset number:** [DATASET NUMBER]  
+**Group ID:** 10
+**Dataset number:** 078
 **Module:** 7COM1079-0901-2026 — Team Research and Development Project
 
 ## Research question
