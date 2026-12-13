@@ -22,8 +22,8 @@ OUT = os.path.join(REPORT_DIR, "7COM1079_Group_Report.docx")
 
 GROUP_ID = "[GROUP ID]"
 DATASET_NO = "[DATASET NUMBER]"
-MEMBERS = ("[Name and student ID of submitting student], "
-           "[Name and student ID of other group members]")
+MEMBERS = ("Sumitkumar Singh (ss25apl), Gaurav Srivastava (gs25ach), "
+           "Tejaswini Vajja (tv25aal), Chaitanya Vadlamudi (cv25aaj)")
 TITLE = ("Undernourishment and life expectancy: a 138-country panel analysis, "
          "2001–2019")
 

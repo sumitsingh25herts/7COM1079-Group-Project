@@ -5,7 +5,7 @@
 # Data: 03-DATA/life expectancy.csv (174 countries, 2001-2019)
 # RQ: Is there an association between the prevalence of
 #     undernourishment (%) and life expectancy at birth (years)?
-# Authors: [GROUP MEMBERS]
+# Authors: Sumitkumar Singh, Gaurav Srivastava, Tejaswini Vajja, Chaitanya Vadlamudi
 # R version: 4.6.1
 # tidyverse component versions: dplyr, tidyr, ggplot2 (see sessionInfo)
 # Date: 13 December 2026
